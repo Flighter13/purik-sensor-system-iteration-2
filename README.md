@@ -55,3 +55,6 @@ the actual receiver/bridge remains a documented implementation gap.
   nRF24 receiver and Linux bridge are pending.
 - Hardware/runtime validation: radar and LiDAR UART/electrical interfaces,
   nRF24 transport, dual-node RF operation, and on-device sensor testing remain.
+## Offline verification (draft host contract)
+
+Run `python -m unittest discover -s tests/unit -v` from the repository root. See [offline protocol](docs/offline-protocol-v1.md), [requirements](docs/requirements.md), and [verification matrix](docs/verification-matrix.md). The heartbeat-only decoder and synthetic replay run without hardware; existing firmware serialization and RF interoperability remain unverified.
